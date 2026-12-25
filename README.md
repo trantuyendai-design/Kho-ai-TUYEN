@@ -1,3 +1,3 @@
 $ pip install ali-anything-hub
-cli-hub search blender
-cli-hub install blender
+cli-hub search Zalo
+cli-hub install Zalo
